@@ -2,7 +2,6 @@
 
 An intelligent healthcare assistant powered by AI that provides personalized health information and guidance.
 
-![HealthGPT](logo.png)
 
 ## Features
 
